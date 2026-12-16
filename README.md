@@ -1,16 +1,55 @@
-Меня зовут Александр, я цифровой гуманитарий. Открываю секреты художественных текстов с помощью Python. <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">.
-- https://dzen.ru/codslov
-- https://habr.com/ru/users/Eco_coder/articles/
-- Как связаться со мной:
-- https://max.ru/u/f9LHodD0cOLjV-ujU_Fbiu5fJgDQF-J-yg8kpB3BvRaCHUPZtwKM2AkVfOg
--   [![Telegram Badge](https://img.shields.io/badge/-panda_ora-blue?style=flat&logo=Telegram&logoColor=white)](your-tg-url)
-- ### Языки и технологии :
-- ![python](https://img.shields.io/badge/python-316192?style=for-the-badge&logo=docker&logoColor=white) 
- 
+# Александр Андрианов
+
+**Маркетолог и аналитик данных.** Более 20 лет в маркетинге и продажах.
+Последние годы работаю с данными самостоятельно: SQL, Python, дашборды.
+
+Ищу удалённую работу: технический контент, продуктовый маркетинг, маркетинговая аналитика.
+
 ---
 
-### My Stats :
-[![GitHub Streak](https://streak-stats.demolab.com?user=ecocity-coder&theme=transparent&hide_border=true&mode=weekly&fire=FF2222&dates=2C68F6&currStreakLabel=2C68F6&currStreakNum=2C68F6)](https://git.io/streak-stats)
-<a href="https://git.io/streak-stats"><img src="http://github-readme-streak-stats.herokuapp.com?user=ecocity-coder" alt="GitHub Streak" /></a>
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ecocity-coder&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
-          
+## Что я делаю
+
+Соединяю три вещи, которые обычно распределены между разными людьми в команде:
+
+- **Понимаю задачу бизнеса.** 20+ лет в маркетинге и продажах: сам принимал решения по бюджетам, каналам и цене, поэтому знаю, какие данные нужны для решения, а какие просто красиво выглядят в отчёте.
+- **Достаю данные сам.** SQL, Python, pandas, дашборды DataLens, Яндекс.Метрика. Не жду аналитика и не заказываю выгрузку — считаю сам.
+- **Объясняю результат.** 35 публикаций на Хабре, суммарно более 400 000 прочтений. Умею довести вывод до того, чтобы его прочитали и использовали.
+
+## Избранные проекты
+
+**[Анализ обращений клиентов и гарантийных замен](https://github.com/ecocity-coder/iqos)**
+Диагностика клиентского опыта по выгрузке сервисной поддержки: где продукт теряет лояльность, где концентрируются гарантийные замены, какие каналы перегружены. Единственный проект на реальных коммерческих данных.
+`pandas` `numpy` `matplotlib`
+
+**[Сегментация клиентов по платёжной дисциплине](https://github.com/ecocity-coder/payers)**
+Разделил базу на группы по платёжному поведению и выделил перспективных плательщиков — вместо единого письма всем разные сценарии работы с разными сегментами.
+`pandas` `seaborn`
+
+**[Поиск драйверов продаж на конкурентном рынке](https://github.com/ecocity-coder/games_market)**
+Определил, какие характеристики продукта действительно связаны с продажами, а какие только кажутся важными. Защита от вложений в неработающие гипотезы.
+`pandas` `seaborn`
+
+**[Исследования авторского стиля на Python](https://habr.com/ru/users/Eco_coder/articles/)**
+Отдельное направление: анализ художественных текстов методами обработки естественного языка — что делает манеру писателя узнаваемой, чем ранние тексты отличаются от поздних. Публикую результаты на Хабре.
+`NLTK` `spaCy` `SBERT` `TF-IDF`
+
+## Публикации
+
+Автор на Хабре — **[35 материалов](https://habr.com/ru/users/Eco_coder/articles/)**, суммарно более 400 000 прочтений, в среднем 10–15 тысяч на статью.
+
+Темы: [укажите 3–4 конкретные темы, например «анализ текстов», «визуализация данных», «NLP на практике»]
+
+## Навыки
+
+**Данные:** SQL · PostgreSQL · Python · pandas · numpy · matplotlib · seaborn · DataLens · Jupyter · A/B-тесты
+**Тексты:** NLTK · spaCy · SBERT · TF-IDF · NLP
+**Маркетинг:** аналитика продаж · Яндекс.Метрика · amoCRM · контент-маркетинг · техническая редактура
+
+## Контакты
+
+- Хабр: https://habr.com/ru/users/Eco_coder/articles/
+- Telegram: [@panda_ora](https://t.me/panda_ora)
+- Email: aandrianov@bk.ru
+- Резюме: [ссылка]
+
+Английский — C1. Формат работы — удалённо.
