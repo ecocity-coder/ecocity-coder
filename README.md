@@ -37,8 +37,7 @@
 
 Автор на Хабре — **[35 материалов](https://habr.com/ru/users/Eco_coder/articles/)**, суммарно более 400 000 прочтений, в среднем 10–15 тысяч на статью.
 
-Темы: [укажите 3–4 конкретные темы, например «анализ текстов», «визуализация данных», «NLP на практике»]
-
+Темы: «анализ текстов», «визуализация данных», «NLP на практике»
 ## Навыки
 
 **Данные:** SQL · PostgreSQL · Python · pandas · numpy · matplotlib · seaborn · DataLens · Jupyter · A/B-тесты
@@ -50,6 +49,6 @@
 - Хабр: https://habr.com/ru/users/Eco_coder/articles/
 - Telegram: [@panda_ora](https://t.me/panda_ora)
 - Email: aandrianov@bk.ru
-- Резюме: [ссылка]
+- Резюме: [https://tarusa.hh.ru/resume/859983efff0ca8503d0039ed1f395a4a444978?hhtmFrom=main]
 
 Английский — C1. Формат работы — удалённо.
